@@ -21,7 +21,11 @@ The goal of this lab was to learn how diodes and bipolar junction transistors (B
 All resistor values were verified to be within tolerance using the DMM. For every circuit, voltages at labeled test points were measured with respect to ground.  
 The voltages across each component (for on and off conditions or each potentiometer setting) was calculated by subtracting node voltages:
 
+V(component) = V(higher potential) - V(lower potential)
+
 Current through components was then calculated using Ohm’s law across known resistor (using measured resistor value):
+
+I = V(component)/R(measured)
 
 ## Part 1- LED Driving Circuits
 
@@ -38,7 +42,7 @@ Current through components was then calculated using Ohm’s law across known re
 3. Applied a 5 V DC supply.  
 4. Measured all node voltages (T2, T3 = VCE, T5 = VBE, etc.) for both switch ON and OFF.  
 5. Calculate voltage across each component (R1, LED, R2, S1) by subtracting measured node voltages.  
-6. Calculated collector current (IC) from voltage across R1, base current (IB) from voltage across R2, and the gain:  
+6. Calculated collector current (IC) from voltage across R1, base current (IB) from voltage across R2, and the gain: β = I(C)/I(B)
 
 ### C) Variable LED Brightness Circuit
 1. Built circuit with potentiometer controlling base voltage (T6) following figure 5 given in Lab 5 Manual.  
