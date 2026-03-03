@@ -57,32 +57,63 @@ Current through components was then calculated using Ohm’s law across known re
 
 ## Results
 
-### Figure 1. Resistor Values Expected and Measured
-![Figure 1. Resistor Values Expected and Measured](images/image.png)
 
-### Figure 2. Measuring Circuit 1 Values
-![Figure 2. Measuring Circuit 1 Values](images/image.jpg)
+<img alt="ResistorValuesLab5" src="https://github.com/user-attachments/assets/8509a804-99f4-4dd2-90cf-8fdd0fdfc374" />
 
-### Figure 3. Circuit 1 Values
-![Figure 3. Circuit 1 Values](images/image2.png)
+*Figure 1. Resistor Values Expected and Measured*
 
-### Figure 4. Measuring Circuit 2 Values
-![Figure 4. Measuring Circuit 2 Values](images/image2.jpg)
 
-### Figure 5. Circuit 2 Values
-![Figure 5. Circuit 2 Values](images/image4.png)
 
-### Figure 6. Measuring Circuit 3 Values
-![Figure 6. Measuring Circuit 3 Values](images/image3.jpg)
+![Circuit1Lab5Measuring](https://github.com/user-attachments/assets/7e2b8e2c-4c30-4b14-b513-7c8a361064a8)
 
-### Figure 7. Circuit 3 Values
-![Figure 7. Circuit 3 Values](images/image3.png)
+*Figure 2. Measuring Circuit 1 Values*
 
-### Figure 8. Measuring Circuit 4 Values
-![Figure 8. Measuring Circuit 4 Values](images/image4.jpg)
 
-### Figure 9. Circuit 4 Values
-![Figure 9. Circuit 4 Values](images/image5.png)
+
+<img alt="Circuit1ValuesLab5" src="https://github.com/user-attachments/assets/65033c9c-fd47-4555-be85-4d82dc98fb16" />
+
+*Figure 3. Circuit 1 Values*
+
+
+
+
+![Circuit2Lab5Measuring](https://github.com/user-attachments/assets/6bc0f007-768d-43df-b476-af25c2bdcb61)
+
+*Figure 4. Measuring Circuit 2 Values*
+
+
+
+<img alt="Circuit2ValuesLab5" src="https://github.com/user-attachments/assets/e902742d-f516-431e-a38b-0da2e8c0a0a7" />
+
+*Figure 5. Circuit 2 Values*
+
+
+
+
+![Circuit3Lab5Measuring](https://github.com/user-attachments/assets/cca04f40-4d7e-4874-ab3c-18b6d24b8e9c)
+
+*Figure 6. Measuring Circuit 3 Values*
+
+
+
+
+<img alt="Circuit3ValuesLab5" src="https://github.com/user-attachments/assets/59472ee2-e5b1-4574-b91a-18b12dfc1db1" />
+
+*Figure 7. Circuit 3 Values*
+
+
+
+
+![Circuit4Lab5Measuring](https://github.com/user-attachments/assets/58190056-af26-465d-89a4-ae200e12b33c)
+
+*Figure 8. Measuring Circuit 4 Values*
+
+
+
+<img alt="Circuit4ValuesLab5" src="https://github.com/user-attachments/assets/8c5c17d2-a0f0-49c0-b88e-e4ef944740a6" />
+
+*Figure 9. Circuit 4 Values*
+
 
 ## Discussion
 
